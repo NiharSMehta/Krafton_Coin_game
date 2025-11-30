@@ -1,0 +1,21 @@
+{
+  "name": "coin-collector-multiplayer",
+  "version": "1.0.0",
+  "description": "Real-time multiplayer Coin Collector game with server authority and latency simulation",
+  "main": "server/game_server.js",
+  "scripts": {
+    "server": "node server/game_server.js",
+    "start": "node server/game_server.js"
+  },
+  "keywords": [
+    "multiplayer",
+    "game",
+    "websocket",
+    "real-time"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ws": "^8.14.2"
+  }
+}

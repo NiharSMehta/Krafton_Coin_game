@@ -1,0 +1,3 @@
+@echo off
+echo Opening Coin Collector Client...
+start "" "%~dp0client\index.html"
